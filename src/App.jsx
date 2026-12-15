@@ -180,8 +180,8 @@ function App() {
 
       <Footer
         authorName="Murilo Schuastz"
-        siteUrl="https://github.com/Launces007"
-        siteLabel="github.com/Launces007"
+        siteUrl="https://github.com/schmurilo"
+        siteLabel="github.com/schmurilo"
       />
     </div>
   )
